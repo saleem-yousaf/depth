@@ -6,16 +6,16 @@ build step, backend, API key or environment variable. Publish the repository roo
 ## What is in the repo
 
     index.html      Page structure and copy
-    style.css       Night blueprint palette, layout, responsive rules
+    style.css       Layout, then the blue and navy look, light and dark
     app.js          Control and journey content, diagram, interactions, checklist export
     favicon.svg     Site icon
     _headers        Security headers for Netlify and Cloudflare Pages (ignored elsewhere)
-    fonts/          IBM Plex Sans and Mono, latin subset, plus the OFL licence
+    montserrat.woff2  Heading font, basic Latin subset (licence in montserrat-OFL.txt)
 
 ## Editing content
 
 - Page copy and sections: `index.html`.
-- Colours and type: the custom properties at the top of `style.css`.
+- Colours and type: the `:root` blocks under "Blue and navy look" in `style.css`.
   Each accent has one meaning; keep it that way or the diagram key stops
   being true.
 - Architecture text: `controls` and `environments` in `app.js`.
@@ -37,16 +37,14 @@ build step, backend, API key or environment variable. Publish the repository roo
 
     python3 -m http.server 8080
 
-## Checks run before release
+## Checks run on this version
 
-Headless Chromium at 1440, 1024 and 390 px wide: no console errors or CSP
-violations, no third-party requests, fonts load locally, no horizontal
-overflow, smallest visible text 12px, journey and control outcomes match the
-switched-off component, the checklist downloads under the CSP with UTF-8
-intact, and all eight overview components are exposed as buttons.
+Headless Chromium at 1440, 1024, 700, 390 and 360 px wide, light and dark: no
+console errors or CSP violations, no third-party requests, the font loads, no
+sideways page scroll, journeys and the switched-off outcomes work, and the
+checklist downloads.
 
-Not checked: Safari and Firefox rendering, and screen reader output on a real
-device. Worth one pass with VoiceOver before announcing it.
+Not checked: Safari and Firefox rendering, and screen reader output.
 
 ## References
 

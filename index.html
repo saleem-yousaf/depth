@@ -10,8 +10,9 @@
      comes from the _headers file on hosts that read it. -->
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<meta name="color-scheme" content="dark">
-<meta name="theme-color" content="#0E1116">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0a0f2d" media="(prefers-color-scheme: dark)">
 <title>Depth: defence in depth, made visible</title>
 <meta name="description" content="Explore defence in depth across on-premises, cloud and hybrid estates. Inspect twelve vendor-neutral controls, trace attack journeys and switch a layer off to see what still holds.">
 <meta name="author" content="Saleem Yousaf">
@@ -22,8 +23,8 @@
 <meta name="twitter:card" content="summary">
 <link rel="canonical" href="https://saleemyousaf.co.uk/depth/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="preload" href="fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css">
+<link rel="preload" href="montserrat.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
 <a class="skip" href="#explorer">Skip to the explorer</a>
@@ -44,10 +45,17 @@
 <section class="intro">
   <div class="intro-copy">
     <p class="eyebrow eyebrow-accent">DEFENCE IN DEPTH / INTERACTIVE FIELD GUIDE</p>
-    <h1>One layer is never enough.</h1>
+    <h1><b>One layer</b> is never enough.</h1>
     <p class="lede">Follow a request from the edge to recovery across on-premises, cloud and hybrid estates. Then switch a layer off and see which of the others still holds.</p>
   </div>
   <p class="intro-meta">12 controls · 3 environments<br>No vendors, no tracking</p>
+  <figure class="rings" aria-label="The twelve controls in three groups">
+    <div class="r1"><span>Prevent <small>8 controls</small></span>
+      <div class="r2"><span>Detect &amp; respond <small>2 controls</small></span>
+        <div class="r3"><span>Recover &amp; govern <small>2 controls</small></span></div>
+      </div>
+    </div>
+  </figure>
 </section>
 
 <section id="explorer" class="explorer" aria-labelledby="canvasTitle">
